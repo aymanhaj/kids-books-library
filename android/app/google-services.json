@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "644861612935",
+    "project_id": "my-library-dc4f1",
+    "storage_bucket": "my-library-dc4f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:644861612935:android:8ee61ffd4f6cdb8c523922",
+        "android_client_info": {
+          "package_name": "com.example.kids_books_library"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCfum_uViLb_6Yc8h2BiLkAMPI2frPJ4Qw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

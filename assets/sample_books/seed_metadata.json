@@ -1,0 +1,86 @@
+[
+  {
+    "title": "Luna the Little Star",
+    "ageCategory": "0-4",
+    "fileType": "pdf",
+    "fileName": "luna_the_little_star.pdf",
+    "storagePath": "books/0-4/pdf/luna_the_little_star.pdf"
+  },
+  {
+    "title": "Luna the Little Star",
+    "ageCategory": "0-4",
+    "fileType": "word",
+    "fileName": "luna_the_little_star.docx",
+    "storagePath": "books/0-4/word/luna_the_little_star.docx"
+  },
+  {
+    "title": "Benny\u2019s Big Balloon",
+    "ageCategory": "0-4",
+    "fileType": "pdf",
+    "fileName": "benny_big_balloon.pdf",
+    "storagePath": "books/0-4/pdf/benny_big_balloon.pdf"
+  },
+  {
+    "title": "Benny\u2019s Big Balloon",
+    "ageCategory": "0-4",
+    "fileType": "word",
+    "fileName": "benny_big_balloon.docx",
+    "storagePath": "books/0-4/word/benny_big_balloon.docx"
+  },
+  {
+    "title": "The Brave Little Turtle",
+    "ageCategory": "4-8",
+    "fileType": "pdf",
+    "fileName": "brave_little_turtle.pdf",
+    "storagePath": "books/4-8/pdf/brave_little_turtle.pdf"
+  },
+  {
+    "title": "The Brave Little Turtle",
+    "ageCategory": "4-8",
+    "fileType": "word",
+    "fileName": "brave_little_turtle.docx",
+    "storagePath": "books/4-8/word/brave_little_turtle.docx"
+  },
+  {
+    "title": "Mia and the Magic Garden",
+    "ageCategory": "4-8",
+    "fileType": "pdf",
+    "fileName": "mia_magic_garden.pdf",
+    "storagePath": "books/4-8/pdf/mia_magic_garden.pdf"
+  },
+  {
+    "title": "Mia and the Magic Garden",
+    "ageCategory": "4-8",
+    "fileType": "word",
+    "fileName": "mia_magic_garden.docx",
+    "storagePath": "books/4-8/word/mia_magic_garden.docx"
+  },
+  {
+    "title": "The Secret Library of Oak Town",
+    "ageCategory": "8-12",
+    "fileType": "pdf",
+    "fileName": "secret_library_oak_town.pdf",
+    "storagePath": "books/8-12/pdf/secret_library_oak_town.pdf"
+  },
+  {
+    "title": "The Secret Library of Oak Town",
+    "ageCategory": "8-12",
+    "fileType": "word",
+    "fileName": "secret_library_oak_town.docx",
+    "storagePath": "books/8-12/word/secret_library_oak_town.docx"
+  },
+  {
+    "title": "Leo and the Lost Robot",
+    "ageCategory": "8-12",
+    "fileType": "pdf",
+    "fileName": "leo_lost_robot.pdf",
+    "storagePath": "books/8-12/pdf/leo_lost_robot.pdf"
+  },
+  {
+    "title": "Leo and the Lost Robot",
+    "ageCategory": "8-12",
+    "fileType": "word",
+    "fileName": "leo_lost_robot.docx",
+    "storagePath": "books/8-12/word/leo_lost_robot.docx"
+  }
+]
